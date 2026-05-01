@@ -5,12 +5,12 @@
 class Noni < Formula
   desc "Drive interactive CLIs from anywhere — turn gh auth login, ssh-copy-id, npm publish into a sequence of stateless calls"
   homepage "https://github.com/williamwa/noni"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/williamwa/noni/releases/download/v0.1.0/noni_0.1.0_Darwin_x86_64.tar.gz"
-      sha256 "1b61fefb06a2743db6745efbc8c9cd3a3ee83d8cefa10a1c5d8a69c6da968e00"
+      url "https://github.com/williamwa/noni/releases/download/v0.1.1/noni_0.1.1_Darwin_x86_64.tar.gz"
+      sha256 "1eef97952864caf5df5e6617f8e123e6fc6530a396233e1d7bdf5b2f8dbd301f"
 
       define_method(:install) do
         bin.install "noni"
@@ -18,8 +18,8 @@ class Noni < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/williamwa/noni/releases/download/v0.1.0/noni_0.1.0_Darwin_arm64.tar.gz"
-      sha256 "bff2e599cf3e760c001cd23a75b1afc03e058d3424b7d0fdb04cc0c4ff38ff7b"
+      url "https://github.com/williamwa/noni/releases/download/v0.1.1/noni_0.1.1_Darwin_arm64.tar.gz"
+      sha256 "a9f45c47e8183ad3162d54400609ae5db1c146e9d7271eba0f477ef2fb2efedb"
 
       define_method(:install) do
         bin.install "noni"
@@ -30,16 +30,16 @@ class Noni < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/williamwa/noni/releases/download/v0.1.0/noni_0.1.0_Linux_x86_64.tar.gz"
-      sha256 "48cc707d28226dc6138e822517e01b2b40ecb61a40bdea92f9fe1c08fb4b6489"
+      url "https://github.com/williamwa/noni/releases/download/v0.1.1/noni_0.1.1_Linux_x86_64.tar.gz"
+      sha256 "af1d65a079d086dfd6b1a5b2da35c1dc6d82788d25ec46bed6af128346ceda4f"
       define_method(:install) do
         bin.install "noni"
         bin.install "nonid"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/williamwa/noni/releases/download/v0.1.0/noni_0.1.0_Linux_arm64.tar.gz"
-      sha256 "2e3756be65a1fc10038f3578582fe83a6c9893220c320b73f8281fef03a24c25"
+      url "https://github.com/williamwa/noni/releases/download/v0.1.1/noni_0.1.1_Linux_arm64.tar.gz"
+      sha256 "8cdc0aebb2440e7c532b8fb3f6258400bf3a6823ff2a13a6122ee7b1bc00145a"
       define_method(:install) do
         bin.install "noni"
         bin.install "nonid"
